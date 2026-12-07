@@ -93,7 +93,7 @@ asdf:
     - name: helm
       github: helm/helm
       versions: 
-        - 4.3.2
+        - 4.3.3
       hosts:
         - victus
     - name: terraform

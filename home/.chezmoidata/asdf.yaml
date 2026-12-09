@@ -59,7 +59,7 @@ asdf:
     - name: rclone
       github: rclone/rclone
       versions: 
-        - 1.76.0
+        - 1.76.1
     - name: shellcheck
       github: koalaman/shellcheck
       versions: 

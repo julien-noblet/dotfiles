@@ -20,7 +20,7 @@ asdf:
     - name: github-cli
       github: cli/cli
       versions: 
-        - 2.106.1
+        - 2.108.0
       hosts:
         - victus
     - name: golang

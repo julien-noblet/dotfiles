@@ -63,7 +63,7 @@ asdf:
     - name: shellcheck
       github: koalaman/shellcheck
       versions: 
-        - 0.11.0
+        - 0.12.0
       hosts:
         - victus
     - name: shfmt

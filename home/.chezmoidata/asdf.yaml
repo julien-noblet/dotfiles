@@ -89,7 +89,7 @@ asdf:
     - name: starship
       github: starship/starship
       versions: 
-        - 1.28.0
+        - 1.28.1
     - name: helm
       github: helm/helm
       versions: 

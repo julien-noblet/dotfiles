@@ -32,7 +32,7 @@ asdf:
     - name: hugo
       github: gohugoio/hugo
       versions: 
-        - 0.173.2
+        - 0.174.0
       hosts:
         - victus
     - name: lazygit
